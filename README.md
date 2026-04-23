@@ -1,7 +1,5 @@
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=3BA4F2&center=true&vCenter=true&width=900&lines=Hola%2C+soy+Diego+Aar%C3%B3n+Rose+Aguirre;Software+Developer+en+formaci%C3%B3n;Construyo+soluciones+reales+con+c%C3%B3digo;Java+%7C+Next.js+%7C+FastAPI+%7C+Python" />
-
+  <h1 align="center">Diego Rose</h1>
 </div>
 
 <h1 align="center">👋 Bienvenido a mi perfil</h1>
@@ -24,7 +22,7 @@
 
 ## 🚀 Sobre mí
 
-Soy **Diego Aarón Rose Aguirre**, estudiante de **Ingeniería en Sistemas Computacionales** enfocado en el desarrollo de software.
+Soy **Diego Rose**, estudiante de **Ingeniería en Sistemas Computacionales** enfocado en el desarrollo de software.
 
 Me especializo en crear soluciones prácticas mediante aplicaciones **web y de escritorio**, combinando lógica de negocio, automatización y buenas prácticas de desarrollo.
 
@@ -107,15 +105,11 @@ Actualmente busco seguir creciendo como desarrollador participando en proyectos 
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DiegoRos3&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DiegoRos3&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 
 ## 🧭 Actualmente
 
-* Mejorando habilidades backend
+* Mejorando habilidades frontend y backend
 * Construyendo proyectos con datos + IA
 * Aprendiendo arquitecturas modernas
 
@@ -137,29 +131,6 @@ Actualmente busco seguir creciendo como desarrollador participando en proyectos 
 </p>
 
 ---
-
-## ✨ Filosofía
-
-```txt
-Resolver problemas reales
-Construir software útil
-Aprender constantemente
-Mejorar cada día
-```
-
----
-
-<div align="center">
-
-### 💬 "Construyendo soluciones reales con código, una línea a la vez."
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DiegoRos3&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" />
-</div>
 
 <div align="center">
   <sub>Gracias por visitar mi perfil 🚀</sub>
